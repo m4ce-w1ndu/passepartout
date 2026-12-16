@@ -1,0 +1,75 @@
+[
+  {
+    "path": "Diagnostics/memtest86plus-9.20-x86_64-grub.iso",
+    "alias": "Memtest86+ 9.20 (64-bit)",
+    "tip": "RAM test for any modern PC. Let it finish at least one full pass.",
+    "url": "https://memtest.org/download/v9.20/mt86plus_9.20_x86_64.grub.iso.zip",
+    "sha256": "8a8e257b37cf5983c913006a268ede5b0ed144fe356e7bf807398c7b2bea8390",
+    "unzip": "grub-memtest.iso"
+  },
+  {
+    "path": "Diagnostics/memtest86plus-9.20-i586-grub.iso",
+    "alias": "Memtest86+ 9.20 (32-bit, old PCs)",
+    "tip": "RAM test for 32-bit PCs.",
+    "url": "https://memtest.org/download/v9.20/mt86plus_9.20_i586.grub.iso.zip",
+    "sha256": "9245824b177d48b0a912ba1173b1f688f513cda09ddd9083333d296b0065be21",
+    "unzip": "grub-memtest.iso"
+  },
+  {
+    "path": "Diagnostics/hdat2cd_lite_77.iso",
+    "alias": "HDAT2 7.7 (legacy BIOS only)",
+    "tip": "Disk test and bad sectors. Needs legacy BIOS/CSM boot. Some functions write to the disk.",
+    "url": "https://www.hdat2.com/files/hdat2cd_lite_77.iso",
+    "sha256": "df095f415c2ab51f505af66126f408a0092da350d72045e5e7f7c885cd160385",
+    "memdisk": true
+  },
+  {
+    "path": "Disk/gparted-live-1.8.1-6-amd64.iso",
+    "alias": "GParted 1.8.1-6",
+    "tip": "Resize, create and repair partitions.",
+    "url": "https://downloads.sourceforge.net/gparted/gparted-live-1.8.1-6-amd64.iso",
+    "sha256": "d789c38779f0d6f7026c12f44c2c52a04f66e28a1aea7d51f3045ad1bbf28411"
+  },
+  {
+    "path": "Disk/clonezilla-live-3.3.5-7-amd64.iso",
+    "alias": "Clonezilla 3.3.5-7",
+    "tip": "Back up, restore and clone whole disks.",
+    "url": "https://downloads.sourceforge.net/clonezilla/clonezilla-live-3.3.5-7-amd64.iso",
+    "sha256": "4e45d76586bfdfa41490141d5f416cfe8d84b9f655a572acd40001b24f123573"
+  },
+  {
+    "path": "Disk-Wipe/shredos-2025.11_32_x86-64_v0.43.1_20261010_lite.iso",
+    "alias": "ShredOS (nwipe 0.43.1)  -  ERASES DISKS",
+    "tip": "WARNING: permanently erases the disks you select, including this USB stick.",
+    "url": "https://github.com/PartialVolume/shredos.x86_64/releases/download/v2025.11_32_x86-64_0.43.1/shredos-2025.11_32_x86-64_v0.43.1_20261010_lite.iso",
+    "sha256": "84064283c005f6436c735bdb9568c451edb9c965606d2b4a120a7e111b31bbe1"
+  },
+  {
+    "path": "Network/netboot.xyz-multiarch.iso",
+    "alias": "netboot.xyz 3.0.3",
+    "tip": "Start OS installers over the internet. Needs a wired connection.",
+    "url": "https://github.com/netbootxyz/netboot.xyz/releases/download/3.0.3/netboot.xyz-multiarch.iso",
+    "sha256": "6b2420bc6a7811c1df0e021cbad1fc0889e45851d20be1205aa9706fce336209"
+  },
+  {
+    "path": "Rescue/systemrescue-13.03-amd64.iso",
+    "alias": "SystemRescue 13.03",
+    "tip": "Full toolkit: data recovery, filesystem repair, network tools.",
+    "url": "https://fastly-cdn.system-rescue.org/releases/13.03/systemrescue-13.03-amd64.iso",
+    "sha256": "b71b98ba6b92145524cb1a72206b9888a59861ad6fb05d127faf618ca0136891"
+  },
+  {
+    "path": "Rescue/supergrub2-classic-2.06s4-multiarch-CD.iso",
+    "alias": "Super GRUB2 Disk 2.06s4",
+    "tip": "Find and start installed systems when the bootloader is broken.",
+    "url": "https://downloads.sourceforge.net/project/supergrub2/2.06s4/super_grub2_disk_2.06s4/supergrub2-classic-2.06s4-multiarch-CD.iso",
+    "sha256": "d26ee9cda990051fbe4c2b367659df5156a130a7ada29f0b4fb0e65928d8ebab"
+  },
+  {
+    "path": "Rescue/alpine-standard-3.25.1-x86_64.iso",
+    "alias": "Alpine Linux 3.25.1",
+    "tip": "Small live Linux shell. Log in as root, no password.",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-standard-3.25.1-x86_64.iso",
+    "sha256": "13057c3b790989a1a37a7543818545152a78d6eb7e90c8cbe7b48e98fc19fbc9"
+  }
+]
